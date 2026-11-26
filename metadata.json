@@ -1,0 +1,10 @@
+{
+  "name": "SIGNLENS — Kacamata Pintar AI Penerjemah BISINDO",
+  "description": "Demonstrasi produk kacamata pintar berbasis Artificial Intelligence dengan pelacakan 21 titik kunci tangan (hand keypoint tracking) untuk penerjemahan BISINDO ke teks dan audio secara waktu nyata.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
